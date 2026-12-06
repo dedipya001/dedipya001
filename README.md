@@ -32,7 +32,7 @@ CPQ & RLM AI Layer   Applied ML            Product Engineering
 <!-- WEEKLY-SNAPSHOT:START -->
 ## Weekly Engineering Snapshot
 
-_Last refreshed: 30 November 2026, 02:53 AM IST_
+_Last refreshed: 07 December 2026, 02:53 AM IST_
 
 ### Current focus
 

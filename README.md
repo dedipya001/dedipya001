@@ -71,7 +71,7 @@ _Last refreshed: 14 December 2026, 09:58 AM IST_
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/dedipya001/dedipya001/main/assets/combined-engineering-activity.svg?v=23"
+    src="https://raw.githubusercontent.com/dedipya001/dedipya001/main/assets/combined-engineering-activity.svg?v=24"
     alt="Combined engineering activity from personal and professional GitHub accounts"
     width="100%"
   />
